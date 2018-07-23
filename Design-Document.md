@@ -40,16 +40,16 @@ TargettedProductsDisplay -- displays 4 buttons with 1 keyword in each that leads
 ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. 
 ​
 ## Other
--Firebase - Login, Sign up, Auth System
+- Firebase - Login, Sign up, Auth System
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build 
 [List of tasks needed to be complete before you can start user testing]
 -Set up storyboard
-..*logInViewController
-..*signUpViewController
-..*keywordProductsViewController
-..*AccountViewController(table view)
+..* logInViewController
+..* signUpViewController
+..* keywordProductsViewController
+..* AccountViewController(table view)
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
