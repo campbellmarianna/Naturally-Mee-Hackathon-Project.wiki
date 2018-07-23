@@ -10,34 +10,34 @@ When a user opens the app, they can either login or sign up. Once they have done
 
 # Technical
 ## Models
--posterImage: UIImage 
--title: String
--description: String
--thumbnailImage:UIImage
--productTitle: String
--button?
--price: float
--productImage:UIImage
--productDescription: String
--button?
+- posterImage: UIImage 
+- title: String
+- description: String
+- thumbnailImage:UIImage
+- productTitle: String
+- button?
+- price: float
+- productImage:UIImage
+- productDescription: String
+- button?
 
 For Week 3,4 and 5:
--firstName: String
--lastName: String
--emailAddress: String 
--starredProduct
+- firstName: String
+- lastName: String
+- emailAddress: String 
+- starredProduct
 
 ## Views
 visualCalenderProducts View - allows user to drag the product they starred in a calendar for when they hope to use the product.
 
 ## Controllers
-MainViewController: displays logo, "Login" and "Sign up" buttons, and provides a short description of Naturally Mee
+- MainViewController: displays logo, "Login" and "Sign up" buttons, and provides a short description of Naturally Mee
 
-KeywordProductDisplayViewController-- displays 4 products with labels, and buttons that lead users to "ProductDetailViewController"</li>
+ - KeywordProductDisplayViewController-- displays 4 products with labels, and buttons that lead users to "ProductDetailViewController"
 
-TargettedProductsDisplay -- displays 4 buttons with 1 keyword in each that leads to "ProductDetailViewController" with a list of products (with image and few word description) associated with the keyword.
+ - TargettedProductsDisplay -- displays 4 buttons with 1 keyword in each that leads to "ProductDetailViewController" with a list of products (with image and few word description) associated with the keyword.
 
-ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. 
+ - ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. 
 ​
 ## Other
 - Firebase - Login, Sign up, Auth System
@@ -45,7 +45,7 @@ ProductDetailViewController-- includes an image of a specific product with the n
 # Weekly Milestone
 ## Week 4 - Usable Build 
 [List of tasks needed to be complete before you can start user testing]
--Set up storyboard
+- Set up storyboard
 ..* logInViewController
 ..* signUpViewController
 ..* keywordProductsViewController
