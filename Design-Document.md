@@ -47,15 +47,15 @@ visualCalenderProducts View - allows user to drag the product they starred in a 
 [List of tasks needed to be complete before you can start user testing]
 - Set up storyboard
 
-⋅⋅* logInViewController
-⋅⋅* signUpViewController
-⋅⋅* keywordProductsViewController
-⋅⋅* AccountViewController(table view)
+  - logInViewController
+  - signUpViewController
+  - keywordProductsViewController
+  - AccountViewController(table view)
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
 - StarredProductInteractiveCalenderView
-⋅⋅*Edit final view after user has drag and dropped products.
+  -Edit final view after user has drag and dropped products.
 
 ​
 ## Week 6 - Polish
