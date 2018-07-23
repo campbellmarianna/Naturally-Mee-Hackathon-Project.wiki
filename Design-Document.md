@@ -21,11 +21,11 @@ When a user opens the app, they can either login or sign up. Once they have done
 - productDescription: String
 - button?
 
-For Week 3,4 and 5:
+For Week 3, 4 and 5:
 - firstName: String
 - lastName: String
 - emailAddress: String 
-- starredProduct
+- starredProduct : boolean
 
 ## Views
 visualCalenderProducts View - allows user to drag the product they starred in a calendar for when they hope to use the product.
